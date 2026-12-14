@@ -1,7 +1,7 @@
 url: https://rfix.me/test
-status: down
-code: 503
-responseTime: 281
-lastUpdated: 2026-12-14T22:56:22.613Z
+status: up
+code: 200
+responseTime: 95
+lastUpdated: 2026-12-14T23:06:32.441Z
 startTime: 2023-03-27T22:00:01.000Z
 generator: Upptime <https://github.com/upptime/upptime>
