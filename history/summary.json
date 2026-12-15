@@ -4,17 +4,17 @@
     "url": "https://rubenfixit.com",
     "icon": "https://rubenfixit.com/wp-content/uploads/2021/05/cropped-rubenfixit-favicon-32x32.png",
     "slug": "website-rubenfixit-com",
-    "status": "up",
+    "status": "down",
     "uptime": "99.72%",
-    "uptimeDay": "94.04%",
-    "uptimeWeek": "97.97%",
-    "uptimeMonth": "98.00%",
+    "uptimeDay": "95.93%",
+    "uptimeWeek": "98.07%",
+    "uptimeMonth": "98.02%",
     "uptimeYear": "99.78%",
-    "time": 1225,
-    "timeDay": 203,
+    "time": 1223,
+    "timeDay": 207,
     "timeWeek": 362,
-    "timeMonth": 245,
-    "timeYear": 1026,
+    "timeMonth": 244,
+    "timeYear": 1024,
     "dailyMinutesDown": {
       "2026-02-03": 22,
       "2026-02-12": 23,
@@ -38,7 +38,7 @@
       "2026-12-12": 34,
       "2026-12-13": 58,
       "2026-12-14": 17,
-      "2026-12-15": 68
+      "2026-12-15": 58
     }
   },
   {
@@ -46,16 +46,16 @@
     "url": "https://rfix.me/test",
     "icon": "https://rubenfixit.com/wp-content/uploads/2021/05/cropped-rubenfixit-favicon-32x32.png",
     "slug": "url-shortner-rfix-me",
-    "status": "up",
+    "status": "down",
     "uptime": "99.80%",
-    "uptimeDay": "94.96%",
-    "uptimeWeek": "98.64%",
-    "uptimeMonth": "98.98%",
+    "uptimeDay": "96.93%",
+    "uptimeWeek": "98.74%",
+    "uptimeMonth": "99.00%",
     "uptimeYear": "99.73%",
-    "time": 516,
-    "timeDay": 263,
-    "timeWeek": 302,
-    "timeMonth": 305,
+    "time": 515,
+    "timeDay": 250,
+    "timeWeek": 303,
+    "timeMonth": 306,
     "timeYear": 512,
     "dailyMinutesDown": {
       "2026-04-19": 18,
@@ -91,7 +91,7 @@
       "2026-12-12": 33,
       "2026-12-13": 31,
       "2026-12-14": 19,
-      "2026-12-15": 53
+      "2026-12-15": 43
     }
   },
   {
@@ -100,7 +100,7 @@
     "icon": "https://www.plex.tv/wp-content/themes/plex/assets/img/favicons/favicon.ico",
     "slug": "plex-server",
     "status": "up",
-    "uptime": "84.47%",
+    "uptime": "84.48%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
