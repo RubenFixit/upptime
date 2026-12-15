@@ -4,17 +4,17 @@
     "url": "https://rubenfixit.com",
     "icon": "https://rubenfixit.com/wp-content/uploads/2021/05/cropped-rubenfixit-favicon-32x32.png",
     "slug": "website-rubenfixit-com",
-    "status": "down",
+    "status": "up",
     "uptime": "99.72%",
-    "uptimeDay": "95.93%",
-    "uptimeWeek": "98.07%",
-    "uptimeMonth": "98.02%",
+    "uptimeDay": "95.63%",
+    "uptimeWeek": "98.03%",
+    "uptimeMonth": "98.01%",
     "uptimeYear": "99.78%",
-    "time": 1223,
-    "timeDay": 207,
-    "timeWeek": 362,
+    "time": 1222,
+    "timeDay": 203,
+    "timeWeek": 360,
     "timeMonth": 244,
-    "timeYear": 1024,
+    "timeYear": 1023,
     "dailyMinutesDown": {
       "2026-02-03": 22,
       "2026-02-12": 23,
@@ -38,7 +38,7 @@
       "2026-12-12": 34,
       "2026-12-13": 58,
       "2026-12-14": 17,
-      "2026-12-15": 58
+      "2026-12-15": 62
     }
   },
   {
@@ -46,16 +46,16 @@
     "url": "https://rfix.me/test",
     "icon": "https://rubenfixit.com/wp-content/uploads/2021/05/cropped-rubenfixit-favicon-32x32.png",
     "slug": "url-shortner-rfix-me",
-    "status": "down",
+    "status": "up",
     "uptime": "99.80%",
-    "uptimeDay": "96.93%",
-    "uptimeWeek": "98.74%",
-    "uptimeMonth": "99.00%",
+    "uptimeDay": "96.64%",
+    "uptimeWeek": "98.69%",
+    "uptimeMonth": "98.99%",
     "uptimeYear": "99.73%",
     "time": 515,
-    "timeDay": 250,
-    "timeWeek": 303,
-    "timeMonth": 306,
+    "timeDay": 242,
+    "timeWeek": 301,
+    "timeMonth": 305,
     "timeYear": 512,
     "dailyMinutesDown": {
       "2026-04-19": 18,
@@ -91,7 +91,7 @@
       "2026-12-12": 33,
       "2026-12-13": 31,
       "2026-12-14": 19,
-      "2026-12-15": 43
+      "2026-12-15": 47
     }
   },
   {
