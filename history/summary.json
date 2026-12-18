@@ -4,17 +4,17 @@
     "url": "https://rubenfixit.com",
     "icon": "https://rubenfixit.com/wp-content/uploads/2021/05/cropped-rubenfixit-favicon-32x32.png",
     "slug": "website-rubenfixit-com",
-    "status": "down",
+    "status": "up",
     "uptime": "99.85%",
-    "uptimeDay": "96.45%",
-    "uptimeWeek": "97.03%",
-    "uptimeMonth": "97.84%",
+    "uptimeDay": "95.37%",
+    "uptimeWeek": "96.87%",
+    "uptimeMonth": "97.80%",
     "uptimeYear": "99.76%",
-    "time": 1128,
-    "timeDay": 176,
+    "time": 1126,
+    "timeDay": 178,
     "timeWeek": 286,
-    "timeMonth": 232,
-    "timeYear": 928,
+    "timeMonth": 231,
+    "timeYear": 927,
     "dailyMinutesDown": {
       "2026-02-03": 22,
       "2026-02-12": 23,
@@ -41,7 +41,7 @@
       "2026-12-15": 94,
       "2026-12-16": 17,
       "2026-12-17": 32,
-      "2026-12-18": 19
+      "2026-12-18": 35
     }
   },
   {
@@ -49,17 +49,17 @@
     "url": "https://rfix.me/test",
     "icon": "https://rubenfixit.com/wp-content/uploads/2021/05/cropped-rubenfixit-favicon-32x32.png",
     "slug": "url-shortner-rfix-me",
-    "status": "down",
+    "status": "up",
     "uptime": "99.80%",
-    "uptimeDay": "98.66%",
-    "uptimeWeek": "98.35%",
-    "uptimeMonth": "98.96%",
+    "uptimeDay": "97.58%",
+    "uptimeWeek": "98.20%",
+    "uptimeMonth": "98.92%",
     "uptimeYear": "99.72%",
-    "time": 498,
-    "timeDay": 236,
+    "time": 497,
+    "timeDay": 238,
     "timeWeek": 266,
-    "timeMonth": 295,
-    "timeYear": 493,
+    "timeMonth": 296,
+    "timeYear": 492,
     "dailyMinutesDown": {
       "2026-04-19": 18,
       "2026-04-29": 49,
@@ -95,7 +95,7 @@
       "2026-12-13": 31,
       "2026-12-14": 19,
       "2026-12-15": 63,
-      "2026-12-18": 19
+      "2026-12-18": 35
     }
   },
   {
@@ -104,7 +104,7 @@
     "icon": "https://www.plex.tv/wp-content/themes/plex/assets/img/favicons/favicon.ico",
     "slug": "plex-server",
     "status": "up",
-    "uptime": "84.51%",
+    "uptime": "84.52%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
