@@ -6,15 +6,15 @@
     "slug": "website-rubenfixit-com",
     "status": "up",
     "uptime": "99.85%",
-    "uptimeDay": "93.28%",
-    "uptimeWeek": "96.64%",
-    "uptimeMonth": "97.70%",
+    "uptimeDay": "94.89%",
+    "uptimeWeek": "96.87%",
+    "uptimeMonth": "97.71%",
     "uptimeYear": "99.75%",
-    "time": 1107,
-    "timeDay": 174,
+    "time": 1106,
+    "timeDay": 175,
     "timeWeek": 178,
     "timeMonth": 229,
-    "timeYear": 917,
+    "timeYear": 916,
     "dailyMinutesDown": {
       "2026-02-03": 22,
       "2026-02-12": 23,
@@ -41,7 +41,7 @@
       "2026-12-15": 94,
       "2026-12-16": 17,
       "2026-12-17": 32,
-      "2026-12-18": 81
+      "2026-12-18": 74
     }
   },
   {
@@ -51,14 +51,14 @@
     "slug": "url-shortner-rfix-me",
     "status": "up",
     "uptime": "99.80%",
-    "uptimeDay": "94.44%",
-    "uptimeWeek": "97.75%",
-    "uptimeMonth": "98.82%",
+    "uptimeDay": "94.95%",
+    "uptimeWeek": "97.93%",
+    "uptimeMonth": "98.83%",
     "uptimeYear": "99.71%",
     "time": 491,
-    "timeDay": 213,
-    "timeWeek": 257,
-    "timeMonth": 292,
+    "timeDay": 208,
+    "timeWeek": 258,
+    "timeMonth": 293,
     "timeYear": 488,
     "dailyMinutesDown": {
       "2026-04-19": 18,
@@ -95,7 +95,7 @@
       "2026-12-13": 31,
       "2026-12-14": 19,
       "2026-12-15": 63,
-      "2026-12-18": 80
+      "2026-12-18": 73
     }
   },
   {
@@ -109,10 +109,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.19%",
-    "time": 402,
-    "timeDay": 301,
-    "timeWeek": 225,
-    "timeMonth": 273,
+    "time": 403,
+    "timeDay": 525,
+    "timeWeek": 286,
+    "timeMonth": 287,
     "timeYear": 376,
     "dailyMinutesDown": {
       "2026-01-03": 419,
