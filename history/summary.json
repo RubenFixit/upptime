@@ -50,17 +50,17 @@
     "url": "https://rfix.me/test",
     "icon": "https://rubenfixit.com/wp-content/uploads/2021/05/cropped-rubenfixit-favicon-32x32.png",
     "slug": "url-shortner-rfix-me",
-    "status": "down",
+    "status": "up",
     "uptime": "99.80%",
-    "uptimeDay": "98.95%",
-    "uptimeWeek": "98.81%",
-    "uptimeMonth": "99.25%",
+    "uptimeDay": "98.75%",
+    "uptimeWeek": "98.79%",
+    "uptimeMonth": "99.24%",
     "uptimeYear": "99.70%",
     "time": 470,
-    "timeDay": 313,
-    "timeWeek": 252,
-    "timeMonth": 295,
-    "timeYear": 463,
+    "timeDay": 301,
+    "timeWeek": 251,
+    "timeMonth": 294,
+    "timeYear": 462,
     "dailyMinutesDown": {
       "2026-04-19": 18,
       "2026-04-29": 49,
@@ -99,7 +99,7 @@
       "2026-12-18": 73,
       "2026-12-19": 16,
       "2026-12-21": 16,
-      "2026-12-23": 15
+      "2026-12-23": 18
     }
   },
   {
@@ -108,7 +108,7 @@
     "icon": "https://www.plex.tv/wp-content/themes/plex/assets/img/favicons/favicon.ico",
     "slug": "plex-server",
     "status": "up",
-    "uptime": "84.57%",
+    "uptime": "84.58%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
