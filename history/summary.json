@@ -7,13 +7,13 @@
     "status": "up",
     "uptime": "99.85%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "98.95%",
-    "uptimeMonth": "98.99%",
+    "uptimeWeek": "99.11%",
+    "uptimeMonth": "99.02%",
     "uptimeYear": "99.75%",
     "time": 1094,
     "timeDay": 148,
     "timeWeek": 168,
-    "timeMonth": 244,
+    "timeMonth": 245,
     "timeYear": 873,
     "dailyMinutesDown": {
       "2026-02-03": 22,
@@ -52,13 +52,13 @@
     "slug": "url-shortner-rfix-me",
     "status": "up",
     "uptime": "99.80%",
-    "uptimeDay": "98.06%",
-    "uptimeWeek": "98.54%",
-    "uptimeMonth": "99.18%",
+    "uptimeDay": "98.86%",
+    "uptimeWeek": "98.57%",
+    "uptimeMonth": "99.21%",
     "uptimeYear": "99.70%",
     "time": 463,
-    "timeDay": 291,
-    "timeWeek": 258,
+    "timeDay": 301,
+    "timeWeek": 257,
     "timeMonth": 269,
     "timeYear": 459,
     "dailyMinutesDown": {
@@ -100,7 +100,7 @@
       "2026-12-19": 16,
       "2026-12-21": 16,
       "2026-12-23": 15,
-      "2026-12-24": 28
+      "2026-12-24": 25
     }
   },
   {
