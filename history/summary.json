@@ -50,9 +50,9 @@
     "url": "https://rfix.me/test",
     "icon": "https://rubenfixit.com/wp-content/uploads/2021/05/cropped-rubenfixit-favicon-32x32.png",
     "slug": "url-shortner-rfix-me",
-    "status": "up",
-    "uptime": "99.80%",
-    "uptimeDay": "97.36%",
+    "status": "down",
+    "uptime": "99.81%",
+    "uptimeDay": "98.57%",
     "uptimeWeek": "98.91%",
     "uptimeMonth": "99.25%",
     "uptimeYear": "99.69%",
@@ -101,7 +101,8 @@
       "2026-12-21": 16,
       "2026-12-23": 15,
       "2026-12-24": 25,
-      "2026-12-25": 38
+      "2026-12-25": 38,
+      "2026-12-26": 0
     }
   },
   {
