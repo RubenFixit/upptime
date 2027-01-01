@@ -50,17 +50,17 @@
     "url": "https://rfix.me/test",
     "icon": "https://rubenfixit.com/wp-content/uploads/2021/05/cropped-rubenfixit-favicon-32x32.png",
     "slug": "url-shortner-rfix-me",
-    "status": "down",
+    "status": "up",
     "uptime": "99.82%",
-    "uptimeDay": "97.95%",
-    "uptimeWeek": "99.50%",
+    "uptimeDay": "97.76%",
+    "uptimeWeek": "99.48%",
     "uptimeMonth": "99.18%",
-    "uptimeYear": "99.69%",
+    "uptimeYear": "99.68%",
     "time": 456,
-    "timeDay": 269,
-    "timeWeek": 270,
-    "timeMonth": 267,
-    "timeYear": 448,
+    "timeDay": 275,
+    "timeWeek": 271,
+    "timeMonth": 268,
+    "timeYear": 447,
     "dailyMinutesDown": {
       "2026-04-19": 18,
       "2026-04-29": 49,
@@ -102,7 +102,7 @@
       "2026-12-23": 15,
       "2026-12-24": 25,
       "2026-12-25": 38,
-      "2027-01-01": 29
+      "2027-01-01": 32
     }
   },
   {
